@@ -1,5 +1,10 @@
 # browser-webfetch
 
+> [!WARNING]
+> **Maintenance ended on December 18, 2026.** There will be no further updates or security fixes.
+> If your AI agent has a built-in browser integration, use it when the agent's web fetch tool cannot load a page.
+> Existing versions remain available on [npm](https://www.npmjs.com/package/browser-webfetch).
+
 [![npm version](https://img.shields.io/npm/v/browser-webfetch.svg)](https://www.npmjs.com/package/browser-webfetch)
 [![License: MIT](https://img.shields.io/npm/l/browser-webfetch.svg)](https://github.com/MichaelLogutov/browser-webfetch/blob/main/LICENSE)
 [![Node.js](https://img.shields.io/node/v/browser-webfetch.svg)](https://nodejs.org/)
@@ -21,7 +26,7 @@ If a captcha is detected, the Chromium window surfaces so you can solve it inter
 
 Requirements: Node.js 24 LTS or newer.
 
-### From npm (recommended)
+### From npm
 
 ```bash
 npm install -g browser-webfetch
